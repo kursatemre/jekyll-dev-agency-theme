@@ -60,6 +60,15 @@ OrionSoft.dev, İzmir merkezli bir web tasarım ve yazılım stüdyosudur. Konak
 
 Projenizi aracı bir satış ekibiyle değil, doğrudan siteyi geliştiren kişiyle konuşursunuz. Bu, hem iletişimi hızlandırır hem de "bunu yapabilir miyiz?" sorusuna aynı gün net cevap almanızı sağlar.
 
+## İzmir'in tüm ilçelerinde
+
+İzmir'in 30 ilçesinin hepsindeki işletmelerle çalışıyoruz. İlçelerin ihtiyaçları birbirinden farklı:
+
+- **Merkez ilçeler (Konak, Karşıyaka, Bornova, Buca, Bayraklı, Çiğli, Karabağlar, Gaziemir, Balçova, Narlıdere):** Klinikler, danışmanlık büroları, eğitim kurumları, mağazalar ve ofisler. Öncelik; mobilde hızlı açılan, aranması ve yol tarifi alınması kolay siteler.
+- **Yarımada (Urla, Seferihisar, Çeşme, Karaburun, Güzelbahçe):** Butik oteller, restoranlar, şarap evleri, üreticiler ve teknopark girişimleri. Bu bölge için ayrıntılı sayfamız: [Urla, Seferihisar ve Çeşme web tasarım](/urla-seferihisar-cesme-web-tasarim/).
+- **Kuzey (Menemen, Aliağa, Foça, Dikili, Bergama, Kınık):** Sanayi ve lojistik firmaları, Foça ve Dikili'deki turizm işletmeleri, Bergama'nın tarihi ve kültürel turizmi.
+- **Güney ve iç kesim (Torbalı, Menderes, Selçuk, Tire, Bayındır, Ödemiş, Kiraz, Beydağ, Kemalpaşa):** Sanayi ve organize sanayi firmaları, çiçekçilik ve tarım üreticileri, Efes ve Şirince çevresindeki konaklama ve turizm işletmeleri.
+
 ## Hangi işletmelere web sitesi yapıyoruz?
 
 - **Yerel hizmet işletmeleri:** Danışmanlık büroları, sağlık ve güzellik merkezleri, eğitim kurumları, ustalar ve servisler. Öncelik; telefon, WhatsApp ve konum bilgisine tek dokunuşla ulaşılması.

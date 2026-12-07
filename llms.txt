@@ -8,6 +8,10 @@
 
 - [İzmir Web Tasarım](https://orionsoft.dev/izmir-web-tasarim/): İzmir'de web sitesi yaptırmak isteyen işletmeler için kurumsal web, e-ticaret, yerel SEO; süre, fiyatlandırma ve çalışma şekli hakkında sık sorulan sorular.
 - [İzmir Yazılım ve Mobil Uygulama](https://orionsoft.dev/izmir-yazilim-firmasi/): Özel yazılım, iOS/Android uygulama, SaaS, yapay zekâ entegrasyonu; kaynak kodu teslimi ve mağaza yayını hakkında sorular.
+- [Urla, Seferihisar ve Çeşme Web Tasarım](https://orionsoft.dev/urla-seferihisar-cesme-web-tasarim/): OrionSoft Seferihisar'dan çalışır; Urla, Çeşme, Alaçatı, Karaburun ve Güzelbahçe'deki butik otel, restoran, şarap evi, üretici ve teknopark girişimleri için web ve yazılım. Yarımadada yüz yüze görüşme mümkündür.
+- [Manisa Web Tasarım](https://orionsoft.dev/manisa-web-tasarim/): OSB tedarikçileri için İngilizce kurumsal siteler, üzüm ve zeytin üreticileri için e-ticaret, B2B paneller.
+- [Aydın Web Tasarım](https://orionsoft.dev/aydin-web-tasarim/): Kuşadası ve Didim'deki turizm işletmeleri, incir ve zeytinyağı üreticileri, Efeler, Nazilli ve Söke'deki firmalar.
+- [Balıkesir Web Tasarım](https://orionsoft.dev/balikesir-web-tasarim/): Ayvalık ve Edremit Körfezi'nin zeytinyağı üreticileri ve pansiyonları, Bandırma'daki sanayi ve liman firmaları.
 - [Ege Bölgesi Web Tasarım](https://orionsoft.dev/ege-web-tasarim/): Manisa, Aydın, Denizli, Muğla, Balıkesir, Uşak, Kütahya ve Afyonkarahisar'daki işletmeler için web ve yazılım; uzaktan çalışma süreci.
 
 ## Hizmetler
