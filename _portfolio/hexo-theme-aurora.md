@@ -23,7 +23,6 @@ technologies:
   - Vite
 ---
 
-# Hexo Theme Aurora - Modern Blog Teması
 
 ## Proje Özeti
 

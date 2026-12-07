@@ -15,7 +15,6 @@ technologies:
   - Tailwind CSS
 ---
 
-# TheLinker - Link-in-Bio Platform
 
 ## Proje Özeti
 

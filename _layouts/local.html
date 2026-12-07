@@ -1,0 +1,136 @@
+---
+layout: default
+---
+{% comment %}
+  Yerel hizmet sayfaları (İzmir, Ege) için şablon.
+  Front matter: h1, eyebrow, description, services[], projects[], process[], faq[], area_served[], service_type
+{% endcomment %}
+
+<article class="section pt-24">
+  <div class="container-custom">
+    <div class="max-w-4xl mx-auto">
+      <header class="text-center mb-16 animate-on-scroll">
+        <div class="mb-6">
+          <span class="inline-block px-4 py-2 bg-orion-cyan/20 border border-orion-cyan/30 text-orion-cyan rounded-full text-sm font-medium">
+            {{ page.eyebrow }}
+          </span>
+        </div>
+        <h1 class="mb-6 text-orion-white">{{ page.h1 | default: page.title }}</h1>
+        <p class="text-xl text-orion-gray max-w-3xl mx-auto mb-8">{{ page.description }}</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="https://wa.me/905457154305" target="_blank" rel="noopener" class="btn btn-primary">WhatsApp'tan Yazın</a>
+          <a href="/iletisim" class="btn btn-secondary">Ücretsiz Teklif Alın</a>
+        </div>
+      </header>
+
+      {% if page.services %}
+      <section class="mb-16" aria-labelledby="local-services">
+        <h2 id="local-services" class="text-center mb-8 text-orion-white">{{ page.services_title | default: "Hizmetlerimiz" }}</h2>
+        <div class="grid md:grid-cols-2 gap-6 card-group">
+          {% for s in page.services %}
+          <div class="card p-6">
+            <h3 class="text-lg mb-2 text-orion-white">{% if s.url %}<a href="{{ s.url }}" class="hover:text-orion-cyan">{{ s.title }}</a>{% else %}{{ s.title }}{% endif %}</h3>
+            <p class="text-orion-gray text-sm">{{ s.text }}</p>
+          </div>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+
+      <div class="prose prose-lg max-w-none mb-16 animate-on-scroll prose-headings:text-orion-white prose-h2:text-orion-white prose-h3:text-orion-white prose-p:text-orion-gray prose-strong:text-orion-white prose-a:text-orion-cyan prose-a:no-underline hover:prose-a:text-orion-purple prose-li:text-orion-gray prose-ul:text-orion-gray prose-ol:text-orion-gray">
+        {{ content }}
+      </div>
+
+      {% if page.projects %}
+      <section class="mb-16" aria-labelledby="local-projects">
+        <h2 id="local-projects" class="text-center mb-8 text-orion-white">Örnek Projeler</h2>
+        <div class="grid md:grid-cols-2 gap-6 card-group">
+          {% for slug in page.projects %}
+            {% assign p = site.portfolio | where: "slug", slug | first %}
+            {% if p %}
+            <a href="{{ p.url }}" class="card p-6 block hover:border-orion-cyan/60 transition-colors">
+              <span class="text-xs text-orion-cyan uppercase tracking-wide">{{ p.category }}</span>
+              <h3 class="text-lg mt-1 mb-2 text-orion-white">{{ p.title }}</h3>
+              <p class="text-orion-gray text-sm">{{ p.excerpt | truncate: 160 }}</p>
+            </a>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+    </div>
+  </div>
+</article>
+
+{% if page.process %}
+<div class="section bg-orion-navy/30">
+  <div class="container-custom">
+    <div class="text-center mb-12 animate-on-scroll">
+      <h2 class="mb-4 text-orion-white">Nasıl Çalışıyoruz?</h2>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto card-group">
+      {% for step in page.process %}
+      <div class="card p-6">
+        <div class="w-12 h-12 bg-gradient-to-br from-orion-cyan to-orion-purple text-white rounded-full flex items-center justify-center text-xl font-bold mb-4">{{ forloop.index }}</div>
+        <h3 class="text-lg mb-2 text-orion-white">{{ step.title }}</h3>
+        <p class="text-orion-gray text-sm">{{ step.description }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endif %}
+
+{% if page.faq %}
+<section class="section" aria-labelledby="local-faq">
+  <div class="container-custom max-w-4xl mx-auto">
+    <h2 id="local-faq" class="text-center mb-10 text-orion-white">Sık Sorulan Sorular</h2>
+    <div class="space-y-4">
+      {% for item in page.faq %}
+      <details class="card p-6 group"{% if forloop.first %} open{% endif %}>
+        <summary class="cursor-pointer font-semibold text-orion-white list-none flex justify-between gap-4">
+          <span>{{ item.q }}</span><span class="text-orion-cyan group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <p class="mt-4 text-orion-gray">{{ item.a }}</p>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<div class="section bg-gradient-to-r from-orion-cyan to-orion-purple text-white relative overflow-hidden">
+  <div class="absolute inset-0 bg-orion-navy/60 backdrop-blur-sm"></div>
+  <div class="container-custom text-center animate-on-scroll relative z-10">
+    <h2 class="text-orion-white mb-6 drop-shadow-lg">{{ page.cta_title | default: "Projenizi Konuşalım" }}</h2>
+    <p class="text-orion-white/90 max-w-2xl mx-auto mb-8 text-lg drop-shadow-md">
+      WhatsApp: <a href="https://wa.me/905457154305" class="underline">+90 545 715 43 05</a> · E-posta: <a href="mailto:info@orionsoft.dev" class="underline">info@orionsoft.dev</a>
+    </p>
+    <a href="/iletisim" class="btn btn-secondary inline-flex items-center gap-2">Ücretsiz Teklif Alın</a>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "{{ page.url | absolute_url }}#service",
+      "name": {{ page.h1 | default: page.title | jsonify }},
+      "serviceType": {{ page.service_type | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "url": "{{ page.url | absolute_url }}",
+      "provider": { "@id": "{{ site.url }}/#organization" },
+      "areaServed": [{% for a in page.area_served %}{ "@type": "{{ a.type | default: 'City' }}", "name": {{ a.name | jsonify }} }{% unless forloop.last %}, {% endunless %}{% endfor %}]
+    }{% if page.faq %},
+    {
+      "@type": "FAQPage",
+      "@id": "{{ page.url | absolute_url }}#faq",
+      "mainEntity": [{% for item in page.faq %}
+        { "@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify }} } }{% unless forloop.last %},{% endunless %}{% endfor %}
+      ]
+    }{% endif %}
+  ]
+}
+</script>

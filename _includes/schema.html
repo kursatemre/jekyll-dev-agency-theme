@@ -3,7 +3,7 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": ["Organization", "ProfessionalService"],
       "@id": "{{ site.url }}/#organization",
       "name": "{{ site.title }}",
       "url": "{{ site.url }}",
@@ -16,26 +16,44 @@
       },
       "description": "{{ site.description }}",
       "email": "{{ site.author.email }}",
-      "sameAs": {{ site.social.links | jsonify }},
-      "founder": {
-        "@type": "Person",
-        "name": "{{ site.author.name }}"
+      "telephone": "+90-545-715-43-05",
+      "image": "{{ site.url }}{{ site.logo }}",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+90-545-715-43-05",
+        "email": "{{ site.author.email }}",
+        "contactType": "sales",
+        "areaServed": "TR",
+        "availableLanguage": ["Turkish", "English"]
       },
+      "sameAs": {{ site.social.links | jsonify }},
       "foundingDate": "2020",
       "address": {
         "@type": "PostalAddress",
         "addressCountry": "TR",
+        "addressRegion": "İzmir",
         "addressLocality": "İzmir"
       },
-      "areaServed": {
-        "@type": "Country",
-        "name": "Türkiye"
-      },
+      "areaServed": [
+        { "@type": "City", "name": "İzmir" },
+        { "@type": "AdministrativeArea", "name": "Ege Bölgesi" },
+        { "@type": "City", "name": "Manisa" },
+        { "@type": "City", "name": "Aydın" },
+        { "@type": "City", "name": "Denizli" },
+        { "@type": "City", "name": "Muğla" },
+        { "@type": "City", "name": "Balıkesir" },
+        { "@type": "Country", "name": "Türkiye" }
+      ],
       "knowsAbout": [
+        "Web Tasarım",
         "Web Development",
         "Full-Stack Development",
         "E-commerce Solutions",
+        "ikas",
         "Mobile App Development",
+        "React Native",
+        "SEO",
+        "AI Integration",
         "Digital Marketing",
         "React",
         "Next.js",

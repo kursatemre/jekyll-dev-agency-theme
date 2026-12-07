@@ -9,7 +9,6 @@ excerpt: "Markanızın sosyal medyada başarılı olması için ihtiyacınız ol
 featured_image: "https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=1200&h=630&fit=crop"
 ---
 
-# Sosyal Medya Yönetimi 2025: Profesyonel Başarı Rehberi
 
 Sosyal medya, modern işletmelerin vazgeçilmez pazarlama kanalı haline geldi. Türkiye'de 60+ milyon aktif sosyal medya kullanıcısı var ve günlük ortalama kullanım süresi 2.5 saati buluyor. Markanızın bu dev potansiyelden yararlanması için profesyonel sosyal medya yönetimi şart!
 

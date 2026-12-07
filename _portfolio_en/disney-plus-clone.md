@@ -23,7 +23,6 @@ technologies:
 lang: en
 ---
 
-# Disney+ Clone - Streaming Platform UI
 
 ## Project Overview
 

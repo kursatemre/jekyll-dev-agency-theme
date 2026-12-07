@@ -24,7 +24,6 @@ technologies:
 lang: en
 ---
 
-# Hexo Theme Aurora - Modern Blog Theme
 
 ## Project Overview
 

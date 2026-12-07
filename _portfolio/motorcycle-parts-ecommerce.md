@@ -23,7 +23,6 @@ technologies:
   - Radix UI
 ---
 
-# MotoParça - Motorcycle Parts E-Commerce Platform
 
 ## Proje Özeti
 

@@ -24,7 +24,6 @@ technologies:
 lang: en
 ---
 
-# MotoParça - Motorcycle Parts E-Commerce Platform
 
 ## Project Overview
 

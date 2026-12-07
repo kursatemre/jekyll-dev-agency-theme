@@ -24,7 +24,6 @@ technologies:
 lang: en
 ---
 
-# Netcoretic - Professional E-Commerce Platform
 
 ## Project Overview
 

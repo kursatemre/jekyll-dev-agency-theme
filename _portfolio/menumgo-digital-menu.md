@@ -15,7 +15,6 @@ technologies:
   - Tailwind CSS
 ---
 
-# MenuMgo - Dijital Menü Sistemi
 
 ## Proje Özeti
 

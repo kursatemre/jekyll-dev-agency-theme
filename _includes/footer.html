@@ -47,6 +47,9 @@
           {% for service in nav.services %}
           <li><a href="{{ service.url }}" class="hover:text-orion-cyan transition-colors">{{ service.title }}</a></li>
           {% endfor %}
+          {% for item in nav.local %}
+          <li><a href="{{ item.url }}" class="hover:text-orion-cyan transition-colors">{{ item.title }}</a></li>
+          {% endfor %}
         </ul>
       </div>
 

@@ -10,7 +10,6 @@ project_url: "https://ekipproje.com/"
 excerpt: "Türk mimarlık ve mühendislik firması için geliştirilmiş enterprise-grade web platformu. Next.js 15, Supabase ve gelişmiş admin panel ile lüks marka kimliği yansıtan modern çözüm."
 ---
 
-# Ekip Proje - Mimarlık & Mühendislik Platformu
 
 ## Proje Özeti
 

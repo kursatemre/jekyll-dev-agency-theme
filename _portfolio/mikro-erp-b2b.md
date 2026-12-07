@@ -21,7 +21,6 @@ technologies:
   - SQL Server
 ---
 
-# Mikro ERP B2B - Plasiyer Cari Entegreli Sistem
 
 ## Proje Özeti
 

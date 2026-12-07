@@ -1,107 +1,80 @@
 ---
 layout: case-study
-title: "Balık Cepte - AI-Powered Fishing Platform"
-client: "Balık Cepte"
+title: "Balık Cepte: AI-Powered Fishing App"
+client: "Balık Cepte (an OrionSoft product)"
 category: "Mobile App"
-tags: [Next.js, Expo, React Native, Claude AI, Supabase, iOS, Android]
-date: 2026-01-01
+tags: [React Native, Expo, Next.js, Claude AI, Cloudflare, RevenueCat, iOS, Android]
+date: 2026-03-28
+last_modified_at: 2026-12-08
 featured_image: "https://i.hizliresim.com/iax850q.png"
 project_url: "https://balikcepte.app/"
-excerpt: "AI-powered catch journal and prediction platform for Turkish anglers. Available on iOS, Android and Web — delivering hourly success predictions with solunar calendar, real-time weather data, and Claude AI."
+excerpt: "An AI-powered fishing app built and published by OrionSoft. Launched on 28 March 2026, it has reached close to 10,000 users and entered the top 20 of the Turkish App Store Sports category."
 results:
-  - value: "1,000+"
-    label: "Registered Users"
-  - value: "3"
-    label: "Platforms (iOS/Android/Web)"
-  - value: "4"
-    label: "Sea Coverage"
+  - value: "~10,000"
+    label: "Users (November 2026)"
+  - value: "Top 20"
+    label: "Turkish App Store, Sports"
+  - value: "~67%"
+    label: "Lower AI cost per prediction"
 technologies:
-  - Next.js 14
-  - Expo React Native
-  - Claude Sonnet 4.6
-  - Supabase
+  - Expo / React Native
+  - Next.js
+  - Claude Sonnet (Anthropic API)
+  - Cloudflare Workers
+  - RevenueCat
   - Open-Meteo API
-  - Leaflet / OpenStreetMap
-  - EAS Build & Vercel
+  - EAS Build
 ---
-
-# Balık Cepte - AI-Powered Fishing Platform
 
 ## Project Summary
 
-Balık Cepte is an AI-powered catch journal and prediction platform built for Turkish anglers. Available on iOS, Android, and Web, it combines Claude AI, solunar calendar data, and real-time weather to generate hourly success predictions for LRF, SPIN, and SURFCASTING disciplines.
+Balık Cepte is an AI-powered fishing app for shore anglers. It is OrionSoft's own product: we handled every step ourselves, from idea and design to development, App Store and Google Play releases, user acquisition and the revenue model.
+
+For a selected fishing spot, the app combines weather, sea, pressure and solunar data into an hour-by-hour catch score and delivers a personalised AI forecast with Claude. It launched on 28 March 2026, runs on iOS and Android, and reached close to 10,000 users by November 2026.
 
 ## Challenge
 
-### Business Requirements
-
-- **Multi-Platform**: Consistent experience across iOS, Android, and Web from a single codebase
-- **Personalization**: Predictions based on the user's own spot history, not generic advice
-- **Community Trust**: Collecting real catch data while filtering out fake reports
-- **Offline Support**: Logging catches without an internet connection
-
-### Technical Requirements
-
-- Real-time weather, sea, and solunar data integration
-- Secure multi-user data isolation
-- Daily morning push notifications
-- App Store and Google Play store builds with OTA update capability
+- **Personal forecasts, not generic advice:** Anglers want to know whether fish will bite at their own spot.
+- **AI cost:** Every forecast is a language model call, so cost could grow quickly with the user base.
+- **Retention:** Early analysis showed that most users never added their first spot.
+- **Two stores, small team:** Shipping iOS and Android from one codebase with regular updates.
 
 ## Solution
 
-### AI Prediction Engine
+### AI forecast engine
 
-Powered by **Claude Sonnet 4.6**, the prediction system combines solunar periods, atmospheric pressure trends, wind, water temperature, and wave data to calculate a 0–100 success score for every hour of the day. The user's own catch history is factored in — repeated success at the same spot personalizes the AI's output over time.
+The forecast system runs on Claude Sonnet. It combines solunar periods, pressure trend, wind, waves and water temperature into a 0–100 score with an explained forecast for every hour of the day, and it also takes the user's own catch history into account. Prompt caching and model selection cut the AI cost per forecast by about 67%.
 
-### Data Sources
+### A product simplified by data
 
-- **Open-Meteo**: Weather, wave height, sea surface temperature
-- **suncalc**: Solunar periods and moon phase
-- **Community data**: Verified catch reports continuously improve prediction quality
+When SQL analysis showed that a long sign-up flow was losing users, we shortened the 7-step onboarding and reduced the home screen to a score card, a map and an AI forecast button.
+
+### Infrastructure
+
+The app ships to iOS and Android from a single Expo / React Native codebase. The backend and data run on Cloudflare. Subscriptions are managed with RevenueCat through the App Store and Google Play, and user and revenue metrics are tracked in an access-restricted admin dashboard.
+
+### Website and SEO
+
+[balikcepte.app](https://balikcepte.app/) is a Next.js content site on Cloudflare that grows with species and region guides. Its guide pages were indexed by Google within two weeks of launch and started earning search impressions.
 
 ## Features
 
-### Dashboard
-- 7-day date picker — weather, moon, and solunar data update per selected date
-- Hourly score chips — best hours of the day at a glance
-- Solunar calendar widget — active periods shown in real time
-- Next-day scores (+1 to +4 days ahead)
-
-### AI Catch Prediction
-- LRF / SPIN / SURFCASTING discipline modes
-- Best time window, hourly probability breakdown, species predictions
-- Lure/bait suggestions — inventory match automatically highlighted
-
-### Spot Management
-- Select on map, GPS, or manual coordinates
-- Bottom type, depth range, and facing direction tracking
-
-### Map Score Card
-- Tap any point on the map for an instant catch potential score
-- Land detection with clear user feedback
-
-### Catch Reports & Gallery
-- Multi-step form: spot/GPS → lures → result → date
-- Photo catch logging and full gallery view
-
-### Offline Mode
-- Log catches without internet
-- Automatic sync when connection is restored
-
-### Community Feed
-- Region filter (Aegean, Mediterranean, Marmara, Black Sea)
-- Reactions, comments, and follow system
-
-### Push Notifications
-- Daily morning notification with the day's score and best fishing window
-- Native iOS and Android delivery
+- Hour-by-hour catch score with a 7-day view
+- AI catch forecast and AI chat guide powered by Claude
+- Map, spot logging and heat map
+- Photo-based catch logging with auto-filled details, plus tackle logging
+- Lure and bait suggestions based on conditions
+- Community catch feed, points, leaderboards and competitions
+- Push notifications at high-score hours
+- Legal size and fishing ban warnings
+- Subscriptions and forecast packs
 
 ## Results
 
-- Live on App Store and Google Play
-- Data model covering all 4 seas of Turkey
-- First Turkish fishing app powered by AI predictions
-- Growing steadily toward the goal of becoming Turkey's best fishing platform
+- Launched on 28 March 2026; close to 10,000 users by November 2026
+- Top 20 in the Turkish App Store Sports category
+- Live on iOS and Android, earning revenue through subscriptions
+- About 67% lower AI cost per forecast
 
 ## Store Links
 

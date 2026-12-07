@@ -1,107 +1,82 @@
 ---
 layout: case-study
-title: "Balık Cepte - AI Destekli Balıkçılık Platformu"
-client: "Balık Cepte"
+title: "Balık Cepte: Yapay Zekâlı Balıkçılık Uygulaması"
+client: "Balık Cepte (OrionSoft ürünü)"
 category: "Mobil Uygulama"
-tags: [Next.js, Expo, React Native, Claude AI, Supabase, iOS, Android]
-date: 2026-01-01
+tags: [React Native, Expo, Next.js, Claude AI, Cloudflare, RevenueCat, iOS, Android]
+date: 2026-03-28
+last_modified_at: 2026-12-08
 featured_image: "https://i.hizliresim.com/iax850q.png"
 project_url: "https://balikcepte.app/"
-excerpt: "Türk balıkçılar için AI destekli av günlüğü ve tahmin platformu. iOS, Android ve Web'de çalışan uygulama; solunar takvim, gerçek zamanlı hava verileri ve Claude AI ile saatlik başarı tahmini sunar."
+excerpt: "OrionSoft'un kendi geliştirip yayınladığı, yapay zekâ destekli balıkçılık uygulaması. 28 Mart 2026'da yayına çıktı; 10.000'e yakın kullanıcıya ulaştı ve App Store Türkiye Spor kategorisinde ilk 20'ye girdi."
 results:
-  - value: "1.000+"
-    label: "Kayıtlı Kullanıcı"
-  - value: "3"
-    label: "Platform (iOS/Android/Web)"
-  - value: "4"
-    label: "Deniz Kapsamı"
+  - value: "10.000'e yakın"
+    label: "Kullanıcı (Kasım 2026)"
+  - value: "İlk 20"
+    label: "App Store Türkiye, Spor kategorisi"
+  - value: "~%67"
+    label: "Yapay zekâ maliyetinde düşüş"
 technologies:
-  - Next.js 14
-  - Expo React Native
-  - Claude Sonnet 4.6
-  - Supabase
+  - Expo / React Native
+  - Next.js
+  - Claude Sonnet (Anthropic API)
+  - Cloudflare Workers
+  - RevenueCat
   - Open-Meteo API
-  - Leaflet / OpenStreetMap
-  - EAS Build & Vercel
+  - EAS Build
 ---
-
-# Balık Cepte - AI Destekli Balıkçılık Platformu
 
 ## Proje Özeti
 
-Balık Cepte, Türk balıkçılar için geliştirilmiş AI destekli av günlüğü ve tahmin platformudur. iOS, Android ve Web olmak üzere üç platformda erişilebilen uygulama; Claude AI, solunar takvim ve gerçek zamanlı hava verilerini birleştirerek LRF, SPİN ve SURFCASTING disiplinleri için saatlik başarı tahmini üretir.
+Balık Cepte, kıyı balıkçıları için geliştirdiğimiz yapay zekâ destekli bir balıkçılık uygulaması. Bir müşteri projesi değil, OrionSoft'un kendi ürünü: fikirden tasarıma, geliştirmeden mağaza yayınına, kullanıcı kazanımından gelir modeline kadar her adımı biz yürüttük.
 
-## Challenge (Zorluk)
+Uygulama; seçilen mera için hava, deniz, basınç ve solunar verilerini birleştirerek saat saat av skoru üretiyor ve Claude ile kişiselleştirilmiş av tahmini sunuyor. 28 Mart 2026'da yayına çıktı, iOS ve Android'de kullanılıyor ve Kasım 2026 itibarıyla 10.000'e yakın kullanıcıya ulaştı.
 
-### İş İhtiyaçları
+## Zorluk
 
-- **Çok Platform**: iOS, Android ve Web'de tek kod tabanından tutarlı deneyim sunmak
-- **Kişiselleştirme**: Genel balıkçılık tavsiyesi değil, kullanıcının kendi mera geçmişine göre tahmin
-- **Topluluk Güveni**: Gerçek av verilerini toplarken sahte raporları önlemek
-- **Offline Destek**: İnternetsiz ortamda av raporu kaydedebilmek
+- **Genel tavsiye değil, kişisel tahmin:** Balıkçılar "bugün balık var mı?" sorusuna kendi meraları için cevap istiyor.
+- **Yapay zekâ maliyeti:** Her tahmin bir dil modeli çağrısı demek; kullanıcı sayısı arttıkça maliyet hızla büyüyebiliyordu.
+- **Kullanıcıyı tutmak:** İlk analizler, kullanıcıların büyük kısmının ilk merasını hiç eklemediğini gösterdi.
+- **Küçük ekiple iki mağaza:** iOS ve Android'i aynı kod tabanından, düzenli güncellemelerle yürütmek.
 
-### Teknik Gereksinimler
+## Çözüm
 
-- Gerçek zamanlı hava, deniz ve solunar veri entegrasyonu
-- Çok kullanıcılı güvenli veri izolasyonu
-- Günlük sabah push bildirimleri
-- App Store ve Google Play store build + OTA güncelleme altyapısı
+### Yapay zekâ tahmin motoru
 
-## Solution (Çözüm)
+Claude Sonnet ile çalışan tahmin sistemi; solunar periyotları, basınç trendini, rüzgârı, dalgayı ve su sıcaklığını birleştirip günün her saati için 0–100 arası bir av skoru ve açıklamalı tahmin üretiyor. Kullanıcının kendi av kayıtları da tahmine dahil ediliyor. İstem önbellekleme (prompt caching) ve model seçimi optimizasyonuyla tahmin başına yapay zekâ maliyetini yaklaşık %67 düşürdük.
 
-### AI Tahmin Motoru
+### Veriyle sadeleşen ürün
 
-**Claude Sonnet 4.6** ile güçlendirilen tahmin sistemi; solunar periyotları, hava basıncı trendi, rüzgar, su sıcaklığı ve dalga verilerini birleştirerek günün her saati için 0–100 arası başarı skoru hesaplar. Kullanıcının geçmiş av verileri de tahmine dahil edilir; aynı merada tekrar eden başarılı avlar AI'ın tahminini kişiselleştirir.
+SQL analizleri, uzun bir kayıt sürecinin kullanıcıyı kaybettirdiğini gösterince 7 adımlı karşılama akışını kısalttık; ana ekranı skor kartı, harita ve yapay zekâ tahmin butonuna indirdik.
 
-### Veri Kaynakları
+### Altyapı
 
-- **Open-Meteo**: Hava durumu, dalga yüksekliği, su sıcaklığı
-- **suncalc**: Solunar periyotlar ve ay fazı
-- **Topluluk verisi**: Onaylı av raporları tahmin kalitesini artırır
+Uygulama Expo / React Native ile tek kod tabanından iOS ve Android'e çıkıyor. Arka uç ve veri Cloudflare üzerinde çalışıyor. Abonelikler RevenueCat ile App Store ve Google Play üzerinden yönetiliyor. Kullanıcı ve gelir metrikleri, erişimi kısıtlı bir yönetim panelinden izleniyor.
+
+### Web sitesi ve SEO
+
+[balikcepte.app](https://balikcepte.app/), Next.js ile geliştirilip Cloudflare'de yayınlanan, tür ve bölge rehberleriyle büyüyen bir içerik sitesi. Rehber sayfaları yayından sonraki iki hafta içinde Google dizinine girdi ve aramalarda gösterim almaya başladı.
 
 ## Özellikler
 
-### Dashboard
-- 7 günlük tarih seçici — hava, ay ve solunar veriler seçilen güne göre güncellenir
-- Saatlik skor chip'leri — günün en verimli saatlerini tek bakışta görme
-- Solunar takvim widget — aktif periyotlar anlık gösterilir
-- İleri gün skoru (+1 ila +4 gün görünümü)
-
-### AI Av Tahmini
-- LRF / SPİN / SURFCASTING disiplin modları
-- En iyi saat dilimi, saatlik olasılık dağılımı, tür tahminleri
-- Sahte/yem önerileri — envanterdeki sahte eşleşmesi otomatik işaretlenir
-
-### Mera Yönetimi
-- Haritadan seç, GPS veya manuel koordinat girişi
-- Zemin yapısı, derinlik aralığı, cephe yönü kaydı
-
-### Harita Skor Kartı
-- Haritada herhangi bir noktaya dokunarak anlık av potansiyeli görme
-- Kara noktası tespiti ile anlamlı uyarılar
-
-### Av Raporları & Galeri
-- Çok adımlı form: mera/GPS → sahte → sonuç → tarih
-- Fotoğraflı av kaydı ve tüm avların galeri görünümü
-
-### Offline Mod
-- İnternet olmadan av raporu kaydetme
-- Online'a dönünce otomatik senkronizasyon
-
-### Topluluk Feed
-- Bölge bazlı filtreleme (Ege, Akdeniz, Marmara, Karadeniz)
-- Reaksiyon, yorum ve takipçi sistemi
-
-### Push Bildirimleri
-- Her sabah günün av skoru ve en iyi saat penceresiyle bildirim
-- iOS ve Android native bildirim desteği
+- Saat saat av skoru ve 7 günlük görünüm
+- Claude ile yapay zekâ av tahmini ve yapay zekâ sohbet rehberi
+- Harita, mera kaydı ve ısı haritası
+- Fotoğraftan otomatik doldurulan av kaydı ve takım kaydı
+- Koşullara göre yem ve sahte önerileri
+- Topluluk av akışı, puanlar, liderlik tabloları ve yarışmalar
+- Yüksek skor saatlerinde anlık bildirim
+- Yasal av boyu ve av yasağı uyarıları
+- Abonelik ve tahmin paketleri
 
 ## Sonuçlar
 
-- App Store ve Google Play'de aktif yayın
-- Türkiye'nin 4 denizini kapsayan veri modeli
-- Yapay zeka destekli ilk Türkçe balıkçılık uygulaması
-- Türkiye'nin en iyi balıkçılık platformu olma hedefiyle büyümeye devam
+- 28 Mart 2026'da yayına çıktı; Kasım 2026 itibarıyla 10.000'e yakın kullanıcı
+- App Store Türkiye Spor kategorisinde ilk 20
+- iOS ve Android'de yayında, abonelik modeliyle gelir üretiyor
+- Yapay zekâ maliyetinde yaklaşık %67 düşüş
+
+Bu proje, müşterilerimize sunduğumuz [mobil uygulama ve özel yazılım](/izmir-yazilim-firmasi/) hizmetinin en somut örneği: aynı yaklaşımla sizin ürününüzü de fikirden mağazaya taşıyabiliriz.
 
 ## Mağaza Linkleri
 

@@ -22,7 +22,6 @@ technologies:
   - CSS
 ---
 
-# Disney+ Clone - Streaming Platform UI
 
 ## Proje Özeti
 

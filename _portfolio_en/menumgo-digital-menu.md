@@ -16,7 +16,6 @@ technologies:
 lang: en
 ---
 
-# MenuMgo - Digital Menu System
 
 ## Project Overview
 

@@ -1,0 +1,40 @@
+# OrionSoft.dev
+
+> OrionSoft.dev, İzmir merkezli bir web tasarım ve yazılım stüdyosudur. İzmir ve Ege Bölgesi'ndeki (Manisa, Aydın, Denizli, Muğla, Balıkesir, Uşak, Kütahya, Afyonkarahisar) ve Türkiye'nin her yerindeki işletmeler için kurumsal web sitesi, e-ticaret, iOS/Android mobil uygulama, özel yazılım, SEO ve reklam yönetimi hizmeti verir. Projeler doğrudan geliştiriciyle yürütülür; görüşmeler online yapılır, İzmir'de gerektiğinde yüz yüze görüşülebilir.
+
+İletişim: WhatsApp ve telefon +90 545 715 43 05 · E-posta info@orionsoft.dev · https://orionsoft.dev/iletisim
+
+## Hizmet bölgeleri
+
+- [İzmir Web Tasarım](https://orionsoft.dev/izmir-web-tasarim/): İzmir'de web sitesi yaptırmak isteyen işletmeler için kurumsal web, e-ticaret, yerel SEO; süre, fiyatlandırma ve çalışma şekli hakkında sık sorulan sorular.
+- [İzmir Yazılım ve Mobil Uygulama](https://orionsoft.dev/izmir-yazilim-firmasi/): Özel yazılım, iOS/Android uygulama, SaaS, yapay zekâ entegrasyonu; kaynak kodu teslimi ve mağaza yayını hakkında sorular.
+- [Ege Bölgesi Web Tasarım](https://orionsoft.dev/ege-web-tasarim/): Manisa, Aydın, Denizli, Muğla, Balıkesir, Uşak, Kütahya ve Afyonkarahisar'daki işletmeler için web ve yazılım; uzaktan çalışma süreci.
+
+## Hizmetler
+
+- [Kurumsal Web Sitesi](https://orionsoft.dev/hizmetler/kurumsal-web/)
+- [E-Ticaret Çözümleri](https://orionsoft.dev/hizmetler/e-ticaret/): ikas mağaza kurulumu ve tema geliştirme, özel e-ticaret altyapısı
+- [Özel Yazılım Geliştirme](https://orionsoft.dev/hizmetler/ozel-yazilim/)
+- [Google ve Meta Reklam Yönetimi](https://orionsoft.dev/hizmetler/reklam-yonetimi/)
+- [Sosyal Medya Yönetimi](https://orionsoft.dev/hizmetler/sosyal-medya/)
+- [Kişisel Web Sitesi ve Portfolyo](https://orionsoft.dev/hizmetler/kisisel-site/)
+
+## Öne çıkan projeler
+
+- [Balık Cepte](https://orionsoft.dev/portfolyo/balik-cepte-mobile-app/): OrionSoft'un kendi geliştirdiği, yapay zekâ destekli balıkçılık uygulaması. iOS ve Android'de yayında; 28 Mart 2026'da çıktı, 10.000'e yakın kullanıcıya ulaştı ve App Store Türkiye Spor kategorisinde ilk 20'ye girdi. Web: https://balikcepte.app
+- [MenumGo](https://orionsoft.dev/portfolyo/menumgo-digital-menu/): Restoranlar için QR kod tabanlı dijital menü sistemi.
+- [Arimia](https://orionsoft.dev/portfolyo/arimia-ecommerce/): ikas altyapısında bal ve arıcılık ürünleri e-ticaret sitesi.
+- [BCS İçecek](https://orionsoft.dev/portfolyo/bcs-icecek-corporate-website/): Next.js ile geliştirilmiş kurumsal web sitesi.
+- [Ekip Proje](https://orionsoft.dev/portfolyo/ekip-proje-architecture-platform/): Mimarlık ve mühendislik firması için web platformu ve yönetim paneli.
+- [Mikro ERP B2B](https://orionsoft.dev/portfolyo/mikro-erp-b2b/): Mikro ERP ile entegre B2B satış ve plasiyer sistemi.
+- [Tüm projeler](https://orionsoft.dev/portfolyo/)
+
+## Teknolojiler
+
+Next.js, React, TypeScript, Tailwind CSS, Jekyll, ikas, React Native, Expo, Node.js, ASP.NET Core, Cloudflare Workers, Supabase, PostgreSQL, Claude API.
+
+## Diğer sayfalar
+
+- [Hakkımızda](https://orionsoft.dev/hakkimizda/)
+- [Blog](https://orionsoft.dev/blog/)
+- [English version](https://orionsoft.dev/en/)

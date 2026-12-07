@@ -25,6 +25,14 @@ tr:
     - title: "Reklam Yönetimi"
       url: "/hizmetler/reklam-yonetimi"
 
+  local:
+    - title: "İzmir Web Tasarım"
+      url: "/izmir-web-tasarim/"
+    - title: "İzmir Yazılım ve Mobil Uygulama"
+      url: "/izmir-yazilim-firmasi/"
+    - title: "Ege Bölgesi Web Tasarım"
+      url: "/ege-web-tasarim/"
+
 en:
   main:
     - title: "Home"

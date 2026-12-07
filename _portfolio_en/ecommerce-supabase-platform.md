@@ -11,7 +11,6 @@ excerpt: "Enterprise-grade e-commerce platform developed with Next.js 15 and Sup
 lang: en
 ---
 
-# Enterprise E-commerce Platform - Supabase
 
 ## Project Overview
 

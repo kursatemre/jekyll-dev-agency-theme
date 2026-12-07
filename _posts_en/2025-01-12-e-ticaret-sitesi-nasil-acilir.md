@@ -10,7 +10,6 @@ featured_image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=120
 lang: en
 ---
 
-# How to Start an E-Commerce Site in 2025? Step-by-Step Guide
 
 The e-commerce sector in Turkey is growing 40% annually and is expected to reach 1 trillion TL in 2025. Now is the perfect time to start online sales! In this comprehensive guide, you'll learn all the details of building a successful e-commerce site.
 

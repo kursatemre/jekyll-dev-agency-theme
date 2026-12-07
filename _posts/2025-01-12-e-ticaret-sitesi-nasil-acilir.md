@@ -9,7 +9,6 @@ excerpt: "E-ticaret sitenizi sıfırdan kurmak için ihtiyacınız olan her şey
 featured_image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&h=630&fit=crop"
 ---
 
-# 2025'te E-Ticaret Sitesi Nasıl Açılır? Adım Adım Rehber
 
 E-ticaret sektörü Türkiye'de yıllık %40 büyüyor ve 2025 yılında 1 trilyon TL'ye ulaşması bekleniyor. Online satışa başlamak için şimdi tam zamanı! Bu kapsamlı rehberde, başarılı bir e-ticaret sitesi kurmanın tüm detaylarını öğreneceksiniz.
 

@@ -9,7 +9,6 @@ excerpt: "Freelancer, sanatçı veya profesyonel olarak kişisel markanızı onl
 featured_image: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=1200&h=630&fit=crop"
 ---
 
-# Kişisel Web Sitesi ve Portfolyo Oluşturma Rehberi 2025
 
 Dijital çağda kişisel markanız, kariyerinizin en değerli varlığıdır. Freelancer, sanatçı, tasarımcı, yazar, fotoğrafçı, developer veya herhangi bir profesyonel olun - etkileyici bir kişisel web sitesi ve portfolyo, sizi rakiplerinizden ayıran en güçlü silahınızdır.
 

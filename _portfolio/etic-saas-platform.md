@@ -22,7 +22,6 @@ technologies:
   - Turborepo
 ---
 
-# ETIC - E-Ticaret SaaS Platformu
 
 ## Proje Özeti
 

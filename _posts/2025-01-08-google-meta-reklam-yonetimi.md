@@ -9,7 +9,6 @@ excerpt: "Google ve Meta reklamlarıyla maksimum geri dönüş elde etmenin yoll
 featured_image: "https://images.unsplash.com/photo-1533750516457-a7f992034fec?w=1200&h=630&fit=crop"
 ---
 
-# Google & Meta Reklam Yönetimi: 2025 Başarı Formülü
 
 Dijital reklamcılık, günümüzde en ölçülebilir ve ROI'si en yüksek pazarlama kanalıdır. Google ve Meta (Facebook, Instagram) platformları, Türkiye'de toplam 70+ milyon kullanıcıya ulaşma imkanı sunuyor. Doğru yönetildiğinde, her 1 TL'lik reklam harcamasından 5-10 TL geri dönüş elde edebilirsiniz!
 

@@ -16,7 +16,6 @@ technologies:
 lang: en
 ---
 
-# TheLinker - Link-in-Bio Platform
 
 ## Project Overview
 

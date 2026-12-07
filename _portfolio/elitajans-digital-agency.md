@@ -23,7 +23,6 @@ technologies:
   - Framer Motion
 ---
 
-# Elitajans - Modern Dijital Ajans Platformu
 
 ## Proje Özeti
 

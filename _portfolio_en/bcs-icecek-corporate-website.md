@@ -11,7 +11,6 @@ excerpt: "Ultra-fast, SEO-optimized corporate website developed with Next.js 16 
 lang: en
 ---
 
-# BCS İçecek - Wholesale Water and Beverage Distribution
 
 ## Project Overview
 

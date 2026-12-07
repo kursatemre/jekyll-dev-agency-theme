@@ -117,6 +117,13 @@ layout: default
     <p class="text-orion-white/90 max-w-2xl mx-auto mb-8 text-lg drop-shadow-md">
       {{ page.title }} hizmeti için ücretsiz danışmanlık alın
     </p>
+    {% if page.lang != 'en' %}
+    <p class="text-orion-white/80 max-w-2xl mx-auto mb-8 text-sm drop-shadow-md">
+      İzmir merkezliyiz: <a href="/izmir-web-tasarim/" class="underline">İzmir web tasarım</a> ·
+      <a href="/izmir-yazilim-firmasi/" class="underline">İzmir yazılım</a> ·
+      <a href="/ege-web-tasarim/" class="underline">Ege Bölgesi</a>
+    </p>
+    {% endif %}
     <a href="/iletisim" class="btn btn-secondary inline-flex items-center gap-2">
       Ücretsiz Teklif Alın
       <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
