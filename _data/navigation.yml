@@ -30,7 +30,15 @@ tr:
       url: "/izmir-web-tasarim/"
     - title: "İzmir Yazılım ve Mobil Uygulama"
       url: "/izmir-yazilim-firmasi/"
-    - title: "Ege Bölgesi Web Tasarım"
+    - title: "Urla, Seferihisar ve Çeşme"
+      url: "/urla-seferihisar-cesme-web-tasarim/"
+    - title: "Manisa Web Tasarım"
+      url: "/manisa-web-tasarim/"
+    - title: "Aydın Web Tasarım"
+      url: "/aydin-web-tasarim/"
+    - title: "Balıkesir Web Tasarım"
+      url: "/balikesir-web-tasarim/"
+    - title: "Ege Bölgesi"
       url: "/ege-web-tasarim/"
 
 en:

@@ -64,11 +64,11 @@ OrionSoft.dev İzmir merkezlidir ama müşterilerimiz yalnızca İzmir'de değil
 
 ## Manisa
 
-Manisa'nın organize sanayi bölgesindeki üreticiler ve tedarikçiler için güven veren, İngilizce ürün kataloğu içeren kurumsal siteler hazırlıyoruz. Akhisar zeytini ve Alaşehir, Sarıgöl çevresindeki üzüm gibi tarım ürünlerini satan üreticiler için ise doğrudan tüketiciye satış yapan e-ticaret mağazaları kuruyoruz.
+Organize sanayi bölgesindeki tedarikçiler için İngilizce kurumsal siteler, üzüm ve zeytin üreticileri için e-ticaret. Ayrıntılar: [Manisa web tasarım](/manisa-web-tasarim/).
 
 ## Aydın
 
-Kuşadası ve Didim'deki otel, pansiyon ve tur işletmeleri için çok dilli ve mobilde hızlı açılan siteler; incir, zeytinyağı ve kuru meyve üreticileri için online mağazalar. Turizm sitelerinde öncelik, ziyaretçinin tek dokunuşla WhatsApp'tan ya da telefonla rezervasyon talebi gönderebilmesi.
+Kuşadası ve Didim'deki turizm işletmeleri için çok dilli siteler, incir ve zeytinyağı üreticileri için online mağazalar. Ayrıntılar: [Aydın web tasarım](/aydin-web-tasarim/).
 
 ## Denizli
 
@@ -80,7 +80,7 @@ Bodrum, Marmaris, Fethiye ve Datça'daki otel, villa kiralama, tekne turu ve res
 
 ## Balıkesir
 
-Ayvalık ve Edremit Körfezi'nin zeytinyağı, sabun ve yöresel ürün üreticileri için e-ticaret mağazaları; körfez bölgesindeki pansiyon ve butik oteller için tanıtım siteleri. Bal ve arıcılık ürünleri satan [Arimia](/portfolyo/arimia-ecommerce/) mağazası, bu tür üretici e-ticaretine bir örnek.
+Ayvalık ve Edremit Körfezi'nin zeytinyağı üreticileri ve pansiyonları, Bandırma'nın sanayi ve liman firmaları için web ve yazılım. Ayrıntılar: [Balıkesir web tasarım](/balikesir-web-tasarim/).
 
 ## Uşak, Kütahya ve Afyonkarahisar
 
@@ -88,4 +88,4 @@ Uşak'ın tekstil ve deri üreticileri, Kütahya'nın çini ve porselen atölyel
 
 ## İzmir'deyseniz
 
-İzmir'deki işletmeler için hazırladığımız [İzmir web tasarım](/izmir-web-tasarim/) ve [İzmir yazılım](/izmir-yazilim-firmasi/) sayfalarında hizmetlerimizi daha ayrıntılı anlattık.
+İzmir'deki işletmeler için hazırladığımız [İzmir web tasarım](/izmir-web-tasarim/), [İzmir yazılım](/izmir-yazilim-firmasi/) ve [Urla, Seferihisar ve Çeşme](/urla-seferihisar-cesme-web-tasarim/) sayfalarında hizmetlerimizi daha ayrıntılı anlattık.

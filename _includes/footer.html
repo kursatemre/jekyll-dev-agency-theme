@@ -47,10 +47,15 @@
           {% for service in nav.services %}
           <li><a href="{{ service.url }}" class="hover:text-orion-cyan transition-colors">{{ service.title }}</a></li>
           {% endfor %}
+        </ul>
+        {% if nav.local %}
+        <h4 class="text-orion-cyan text-lg font-semibold mt-8 mb-4">Hizmet Bölgeleri</h4>
+        <ul class="space-y-2">
           {% for item in nav.local %}
           <li><a href="{{ item.url }}" class="hover:text-orion-cyan transition-colors">{{ item.title }}</a></li>
           {% endfor %}
         </ul>
+        {% endif %}
       </div>
 
       <!-- Contact -->
