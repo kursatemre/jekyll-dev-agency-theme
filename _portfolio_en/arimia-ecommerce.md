@@ -22,7 +22,6 @@ technologies:
   - Custom Scripts
 ---
 
-# Arimia - Beekeeping and Honey Products E-Commerce
 
 ## Project Summary
 

@@ -22,7 +22,6 @@ technologies:
   - Özel Script
 ---
 
-# Arimia - Arıcılık ve Bal Ürünleri E-Ticaret Sitesi
 
 ## Proje Özeti
 

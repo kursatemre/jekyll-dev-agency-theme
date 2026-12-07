@@ -23,7 +23,6 @@ technologies:
   - Docker
 ---
 
-# Netcoretic - Profesyonel E-Ticaret Platformu
 
 ## Proje Özeti
 

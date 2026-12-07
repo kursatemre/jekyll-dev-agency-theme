@@ -22,7 +22,6 @@ technologies:
 lang: en
 ---
 
-# Mikro ERP B2B - Sales Representative Account Integrated System
 
 ## Project Overview
 

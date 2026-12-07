@@ -10,7 +10,6 @@ project_url: "https://e-commerce-supabase-bice.vercel.app/"
 excerpt: "Next.js 15 ve Supabase ile geliştirilmiş enterprise-grade e-ticaret platformu. Trendyol entegrasyonu, Meta Conversions API, Google Analytics ve gelişmiş ürün varyant sistemi."
 ---
 
-# Enterprise E-commerce Platform - Supabase
 
 ## Proje Özeti
 

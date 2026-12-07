@@ -11,7 +11,6 @@ excerpt: "Enterprise-grade web platform developed for Turkish architecture and e
 lang: en
 ---
 
-# Ekip Proje - Architecture & Engineering Platform
 
 ## Project Overview
 

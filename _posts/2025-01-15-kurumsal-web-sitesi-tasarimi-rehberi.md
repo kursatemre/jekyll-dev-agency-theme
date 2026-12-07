@@ -9,7 +9,6 @@ excerpt: "Kurumsal web siteniz işletmenizin dijital vitrinidir. Modern, profesy
 featured_image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&h=630&fit=crop"
 ---
 
-# 2025 Kurumsal Web Sitesi Tasarımı: Kapsamlı Rehber
 
 Kurumsal web siteniz, işletmenizin dijital dünyada ilk izlenimi oluşturan en önemli aracıdır. Profesyonel bir kurumsal web sitesi, markanızın güvenilirliğini artırır, müşteri kazanımını kolaylaştırır ve rekabet avantajı sağlar.
 

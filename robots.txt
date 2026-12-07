@@ -1,30 +1,39 @@
 # OrionSoft.dev - robots.txt
-# Tüm arama motorlarına izin ver
+# Arama motorlarına ve yapay zekâ asistanlarına (ChatGPT, Claude, Perplexity,
+# Gemini, Copilot) açığız: sitenin tamamı taranabilir.
 
 User-agent: *
 Allow: /
 
-# Sitemap konumu
+# Yapay zekâ arama ve asistan tarayıcıları
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://orionsoft.dev/sitemap.xml
-
-# Yaygın botlar için özel ayarlar
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: Slurp
-Allow: /
-
-# Engellenen alanlar (varsa)
-Disallow: /_site/
-Disallow: /node_modules/
-Disallow: /.git/
-Disallow: /.jekyll-cache/
-
-# Assets'e izin ver (CSS, JS, resimler için gerekli)
-Allow: /assets/
-
-# Crawl gecikme ayarı (saniye)
-Crawl-delay: 1

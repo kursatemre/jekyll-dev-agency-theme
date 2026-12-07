@@ -23,7 +23,6 @@ technologies:
 lang: en
 ---
 
-# ETIC - E-Commerce SaaS Platform
 
 ## Project Overview
 

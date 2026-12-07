@@ -24,7 +24,6 @@ technologies:
 lang: en
 ---
 
-# Elitajans - Modern Digital Agency Platform
 
 ## Project Overview
 
