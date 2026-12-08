@@ -1,6 +1,6 @@
 ---
 layout: case-study
-title: "BCS İçecek - Wholesale Water and Beverage Distribution"
+title: "BCS İçecek - Beverage Distributor Website"
 client: "BCS İçecek"
 category: "Corporate Web"
 tags: [Next.js, React, TypeScript, Tailwind CSS, SEO]
@@ -9,6 +9,7 @@ featured_image: "https://i.hizliresim.com/8xntcwc.png"
 project_url: "https://bcsmesrubat.com/"
 excerpt: "Ultra-fast, SEO-optimized corporate website developed with Next.js 16 and Tailwind CSS v4 for wholesale water bottle, Cola Turka, and beverage distribution in Istanbul. 100/100 SEO score and 95+ performance."
 lang: en
+description: "Fast, SEO-friendly corporate website built with Next.js and Tailwind CSS for BCS İçecek, a water and beverage distributor in Istanbul."
 ---
 
 

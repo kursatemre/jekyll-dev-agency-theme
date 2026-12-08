@@ -22,6 +22,7 @@ technologies:
   - Tailwind CSS
   - Framer Motion
 lang: en
+description: "Digital agency website and admin panel: 7 service categories, portfolio management, blog and client testimonials."
 ---
 
 

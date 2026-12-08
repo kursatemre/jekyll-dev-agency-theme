@@ -13,6 +13,7 @@ technologies:
   - TypeScript
   - Supabase
   - Tailwind CSS
+description: "Ücretsiz ve açık kaynak link-in-bio platformu: içerik üreticileri ve işletmeler için tema ve analitik destekli kişisel sayfalar."
 ---
 
 

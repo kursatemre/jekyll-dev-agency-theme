@@ -43,6 +43,10 @@
       <link rel="alternate" hreflang="en" href="{{ site.url }}{{ current_path | replace: '/portfolyo', '/en/portfolio' }}" />
     {% elsif current_path contains '/blog' %}
       <link rel="alternate" hreflang="en" href="{{ site.url }}{{ current_path | replace: '/blog', '/en/blog' }}" />
+    {% elsif current_path contains '/hakkimizda' %}
+      <link rel="alternate" hreflang="en" href="{{ site.url }}/en/about/" />
+    {% elsif current_path contains '/iletisim' %}
+      <link rel="alternate" hreflang="en" href="{{ site.url }}/en/contact/" />
     {% endif %}
   {% else %}
     <link rel="alternate" hreflang="en" href="{{ site.url }}{{ current_path }}" />
@@ -55,6 +59,10 @@
       <link rel="alternate" hreflang="tr" href="{{ site.url }}{{ current_path | replace: '/en/portfolio', '/portfolyo' }}" />
     {% elsif current_path contains '/en/blog' %}
       <link rel="alternate" hreflang="tr" href="{{ site.url }}{{ current_path | replace: '/en/blog', '/blog' }}" />
+    {% elsif current_path contains '/en/about' %}
+      <link rel="alternate" hreflang="tr" href="{{ site.url }}/hakkimizda/" />
+    {% elsif current_path contains '/en/contact' %}
+      <link rel="alternate" hreflang="tr" href="{{ site.url }}/iletisim/" />
     {% endif %}
   {% endif %}
 

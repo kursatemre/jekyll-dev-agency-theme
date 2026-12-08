@@ -1,6 +1,6 @@
 ---
 layout: case-study
-title: "Ekip Proje - Architecture & Engineering Platform"
+title: "Ekip Proje - Architecture Platform"
 client: "Ekip Proje"
 category: "Corporate Web"
 tags: [Next.js, React, TypeScript, Supabase, Architecture]
@@ -9,6 +9,7 @@ featured_image: "https://i.hizliresim.com/qb7nnmx.png"
 project_url: "https://ekipproje.com/"
 excerpt: "Enterprise-grade web platform developed for Turkish architecture and engineering firm. Modern solution reflecting luxury brand identity with Next.js 15, Supabase, and advanced admin panel."
 lang: en
+description: "Corporate web platform with an admin panel for architecture and engineering firm Ekip Proje, built with Next.js and Supabase."
 ---
 
 

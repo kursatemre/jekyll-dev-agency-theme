@@ -22,6 +22,7 @@ technologies:
   - Elasticsearch
   - Docker
 lang: en
+description: "E-commerce platform built on Clean Architecture: unlimited product variants, Elasticsearch integration and payment gateway support."
 ---
 
 

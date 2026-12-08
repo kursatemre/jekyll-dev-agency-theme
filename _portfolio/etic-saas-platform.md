@@ -20,6 +20,7 @@ technologies:
   - PostgreSQL
   - Prisma
   - Turborepo
+description: "Çok kiracılı (multi-tenant) e-ticaret SaaS platformu: sınırsız mağaza ve ürün, çoklu ödeme sağlayıcı ve özelleştirilebilir tema sistemi."
 ---
 
 

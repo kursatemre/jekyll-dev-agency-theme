@@ -24,6 +24,7 @@ technologies:
   - RevenueCat
   - Open-Meteo API
   - EAS Build
+description: "OrionSoft'un yapay zekâ destekli balıkçılık uygulaması: 15.000'i aşkın kullanıcı, App Store Türkiye Spor kategorisinde ilk 20, iOS ve Android."
 ---
 
 ## Proje Özeti

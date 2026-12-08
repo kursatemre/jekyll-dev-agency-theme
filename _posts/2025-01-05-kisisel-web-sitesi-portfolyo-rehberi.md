@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Kişisel Web Sitesi ve Portfolyo Oluşturma Rehberi 2025"
+title: "Kişisel Web Sitesi ve Portfolyo Rehberi"
 date: 2025-01-05
-author: "Dijital Ajans Ekibi"
+author: "OrionSoft.dev Ekibi"
 categories: [Web Tasarım, Portfolyo]
 tags: [portfolyo, kişisel site, freelancer, personal branding, cv website]
 excerpt: "Freelancer, sanatçı veya profesyonel olarak kişisel markanızı online'da nasıl inşa edersiniz? İşte etkileyici portfolyo sitesi oluşturmanın sırları."

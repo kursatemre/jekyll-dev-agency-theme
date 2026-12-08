@@ -19,6 +19,7 @@ technologies:
   - 3D Secure
   - ASP.NET Core
   - SQL Server
+description: "Mikro ERP ile entegre B2B satış sistemi: plasiyerler için cari hesap, şubeye göre stok, 3D Secure ödeme ve sipariş yönetimi."
 ---
 
 

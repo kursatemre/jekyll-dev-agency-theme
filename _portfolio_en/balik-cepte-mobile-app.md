@@ -24,6 +24,7 @@ technologies:
   - RevenueCat
   - Open-Meteo API
   - EAS Build
+description: "OrionSoft's AI-powered fishing app: over 15,000 users, top 20 in the Turkish App Store Sports category, live on iOS and Android."
 ---
 
 ## Project Summary

@@ -8,6 +8,7 @@ date: 2024-12-16
 featured_image: "https://i.hizliresim.com/8xntcwc.png"
 project_url: "https://bcsmesrubat.com/"
 excerpt: "İstanbul'da toptan damacana su, Cola Turka ve meşrubat dağıtımı için Next.js 16 ve Tailwind CSS v4 ile geliştirilmiş ultra hızlı, SEO-optimize kurumsal website. 100/100 SEO skoru ve 95+ performance."
+description: "İstanbul'da su ve meşrubat dağıtımı yapan BCS İçecek için Next.js ve Tailwind CSS ile geliştirilmiş hızlı, SEO uyumlu kurumsal web sitesi."
 ---
 
 

@@ -22,6 +22,7 @@ technologies:
   - SCSS
   - Vite
 lang: en
+description: "Blog theme for Hexo built with Vue 3 and TypeScript: SPA navigation, dark/light mode and multi-language support."
 ---
 
 

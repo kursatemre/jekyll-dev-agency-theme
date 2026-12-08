@@ -20,6 +20,7 @@ technologies:
   - HTML/CSS
   - JavaScript
   - Özel Script
+description: "ikas altyapısında özel tasarım ve geliştirmelerle kurulan bal ve arıcılık ürünleri e-ticaret sitesi: özel header, iletişim sayfası ve CSS/JS entegrasyonları."
 ---
 
 

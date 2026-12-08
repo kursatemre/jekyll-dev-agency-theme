@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Google & Meta Advertising Management: 2025 Success Formula"
+title: "Google and Meta Ads Management Guide"
 date: 2025-01-08
-author: "Digital Agency Team"
+author: "OrionSoft.dev Team"
 categories: [Digital Advertising, PPC]
 tags: [google ads, facebook ads, instagram ads, ppc, digital advertising, roas]
 excerpt: "Ways to get maximum return with Google and Meta ads. Strategies and tactics to increase your ROAS to 5X."

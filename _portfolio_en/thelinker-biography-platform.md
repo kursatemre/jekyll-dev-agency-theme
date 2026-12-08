@@ -14,6 +14,7 @@ technologies:
   - Supabase
   - Tailwind CSS
 lang: en
+description: "Free, open-source link-in-bio platform: themed, analytics-ready personal pages for creators, businesses and professionals."
 ---
 
 

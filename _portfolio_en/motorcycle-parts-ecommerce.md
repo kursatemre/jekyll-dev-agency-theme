@@ -1,6 +1,6 @@
 ---
 layout: case-study
-title: "MotoParça - Motorcycle Parts E-Commerce Platform"
+title: "MotoParça - Motorcycle Parts E-Commerce"
 client: "E-Commerce / Automotive"
 category: "E-Commerce"
 tags: [Next.js, React, TypeScript, E-Commerce, B2B]

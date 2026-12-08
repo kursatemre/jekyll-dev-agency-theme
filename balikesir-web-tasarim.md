@@ -1,7 +1,7 @@
 ---
 layout: local
 permalink: /balikesir-web-tasarim/
-title: "Balıkesir Web Tasarım: Ayvalık, Edremit, Bandırma"
+title: "Balıkesir Web Tasarım: Ayvalık ve Bandırma"
 h1: "Balıkesir'de Web Tasarım ve Yazılım: Ayvalık'tan Bandırma'ya"
 eyebrow: "Balıkesir Web Tasarım"
 description: "Ayvalık ve Edremit Körfezi'ndeki zeytinyağı üreticileri ve turizm işletmeleri, Bandırma'daki firmalar ve merkezdeki esnaf için web sitesi, e-ticaret ve yazılım."

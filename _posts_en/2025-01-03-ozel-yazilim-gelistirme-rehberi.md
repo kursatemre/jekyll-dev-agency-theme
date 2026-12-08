@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Custom Software Development: Tailored Solutions for Your Needs 2025"
+title: "Custom Software Development Guide"
 date: 2025-01-03
-author: "Digital Agency Team"
+author: "OrionSoft.dev Team"
 categories: [Software, Technology]
 tags: [custom software, custom software, web app, mobile app, crm, erp]
 excerpt: "Don't off-the-shelf solutions fit your business processes? Discover all aspects, costs, and benefits of custom software development."
