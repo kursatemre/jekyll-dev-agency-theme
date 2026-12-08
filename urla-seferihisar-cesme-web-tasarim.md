@@ -35,7 +35,7 @@ projects:
   - ekip-proje-architecture-platform
 process:
   - title: "Tanışma"
-    description: "Yüz yüze ya da online; işletmenizi, sezonunuzu ve müşterinizi dinliyoruz."
+    description: "İşletmenize gelerek ya da online; işinizi, sezonunuzu ve müşterinizi dinliyoruz."
   - title: "Yazılı Teklif"
     description: "Diller, sayfalar, süre ve fiyatı yazılı olarak netleştiriyoruz."
   - title: "Önizlemeyle Geliştirme"
@@ -44,7 +44,7 @@ process:
     description: "Yayına alıyor, Google ve harita kayıtlarını sezon başlamadan hazır ediyoruz."
 faq:
   - q: "Yarımadadayız, yüz yüze görüşebilir miyiz?"
-    a: "Evet. Seferihisar'dayız; Urla, Çeşme, Karaburun ve Güzelbahçe'deki işletmelerle gerektiğinde yüz yüze görüşmek kolay. Sürecin geri kalanını WhatsApp ve önizleme linkleriyle yürütüyoruz."
+    a: "Evet. Seferihisar'dayız ama bir ofisimiz yok; bunun yerine Seferihisar, Urla, Çeşme, Karaburun ve Güzelbahçe'deki işletmelere gelerek görüşüyoruz. Sürecin geri kalanını WhatsApp ve önizleme linkleriyle yürütüyoruz."
   - q: "Butik otelimiz için aracı platform komisyonu ödemeden rezervasyon alabilir miyiz?"
     a: "Sitenize rezervasyon talep formu ya da WhatsApp üzerinden doğrudan talep ekleyebiliyoruz. Kullandığınız bir rezervasyon sistemi varsa ona bağlantı da verebiliyoruz. Misafirin sizi bulup doğrudan yazması için Google İşletme Profili ve sitenin aynı bilgileri taşıması önemli."
   - q: "Sezon başlamadan site yetişir mi?"
