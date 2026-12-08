@@ -8,10 +8,10 @@ date: 2026-03-28
 last_modified_at: 2026-12-08
 featured_image: "https://i.hizliresim.com/iax850q.png"
 project_url: "https://balikcepte.app/"
-excerpt: "OrionSoft'un kendi geliştirip yayınladığı, yapay zekâ destekli balıkçılık uygulaması. 28 Mart 2026'da yayına çıktı; 10.000'e yakın kullanıcıya ulaştı ve App Store Türkiye Spor kategorisinde ilk 20'ye girdi."
+excerpt: "OrionSoft'un kendi geliştirip yayınladığı, yapay zekâ destekli balıkçılık uygulaması. 28 Mart 2026'da yayına çıktı; 15.000'i aşkın kullanıcıya ulaştı ve App Store Türkiye Spor kategorisinde ilk 20'ye girdi."
 results:
-  - value: "10.000'e yakın"
-    label: "Kullanıcı (Kasım 2026)"
+  - value: "15.000+"
+    label: "Kullanıcı (Aralık 2026)"
   - value: "İlk 20"
     label: "App Store Türkiye, Spor kategorisi"
   - value: "~%67"
@@ -30,7 +30,7 @@ technologies:
 
 Balık Cepte, kıyı balıkçıları için geliştirdiğimiz yapay zekâ destekli bir balıkçılık uygulaması. Bir müşteri projesi değil, OrionSoft'un kendi ürünü: fikirden tasarıma, geliştirmeden mağaza yayınına, kullanıcı kazanımından gelir modeline kadar her adımı biz yürüttük.
 
-Uygulama; seçilen mera için hava, deniz, basınç ve solunar verilerini birleştirerek saat saat av skoru üretiyor ve Claude ile kişiselleştirilmiş av tahmini sunuyor. 28 Mart 2026'da yayına çıktı, iOS ve Android'de kullanılıyor ve Kasım 2026 itibarıyla 10.000'e yakın kullanıcıya ulaştı.
+Uygulama; seçilen mera için hava, deniz, basınç ve solunar verilerini birleştirerek saat saat av skoru üretiyor ve Claude ile kişiselleştirilmiş av tahmini sunuyor. 28 Mart 2026'da yayına çıktı, iOS ve Android'de kullanılıyor ve Aralık 2026 itibarıyla 15.000'i aşkın kullanıcıya ulaştı.
 
 ## Zorluk
 
@@ -71,7 +71,7 @@ Uygulama Expo / React Native ile tek kod tabanından iOS ve Android'e çıkıyor
 
 ## Sonuçlar
 
-- 28 Mart 2026'da yayına çıktı; Kasım 2026 itibarıyla 10.000'e yakın kullanıcı
+- 28 Mart 2026'da yayına çıktı; Aralık 2026 itibarıyla 15.000'i aşkın kullanıcı
 - App Store Türkiye Spor kategorisinde ilk 20
 - iOS ve Android'de yayında, abonelik modeliyle gelir üretiyor
 - Yapay zekâ maliyetinde yaklaşık %67 düşüş

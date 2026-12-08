@@ -63,11 +63,11 @@ faq:
 
 Bizi farklı kılan şey, yazılımı yalnızca müşteri için değil kendimiz için de geliştirip büyütmemiz. Bir ürünü mağazaya çıkarmanın, kullanıcı kazanmanın ve sunucu maliyetini kontrol altında tutmanın ne demek olduğunu kendi ürünlerimizden biliyoruz.
 
-## Örnek: Balık Cepte, fikirden 10.000 kullanıcıya
+## Örnek: Balık Cepte, fikirden 15.000 kullanıcıya
 
 [Balık Cepte](/portfolyo/balik-cepte-mobile-app/), kıyı balıkçıları için geliştirdiğimiz yapay zekâ destekli bir balıkçılık uygulaması. 28 Mart 2026'da yayına alındı ve kısa sürede:
 
-- 10.000'e yakın kullanıcıya ulaştı,
+- 15.000'i aşkın kullanıcıya ulaştı,
 - App Store Türkiye Spor kategorisinde ilk 20'ye girdi,
 - iOS ve Android'de yayınlandı, abonelik sistemi ile gelir üretmeye başladı.
 

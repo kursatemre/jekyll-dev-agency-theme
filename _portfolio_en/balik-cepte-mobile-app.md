@@ -8,10 +8,10 @@ date: 2026-03-28
 last_modified_at: 2026-12-08
 featured_image: "https://i.hizliresim.com/iax850q.png"
 project_url: "https://balikcepte.app/"
-excerpt: "An AI-powered fishing app built and published by OrionSoft. Launched on 28 March 2026, it has reached close to 10,000 users and entered the top 20 of the Turkish App Store Sports category."
+excerpt: "An AI-powered fishing app built and published by OrionSoft. Launched on 28 March 2026, it has passed 15,000 users and entered the top 20 of the Turkish App Store Sports category."
 results:
-  - value: "~10,000"
-    label: "Users (November 2026)"
+  - value: "15,000+"
+    label: "Users (December 2026)"
   - value: "Top 20"
     label: "Turkish App Store, Sports"
   - value: "~67%"
@@ -30,7 +30,7 @@ technologies:
 
 Balık Cepte is an AI-powered fishing app for shore anglers. It is OrionSoft's own product: we handled every step ourselves, from idea and design to development, App Store and Google Play releases, user acquisition and the revenue model.
 
-For a selected fishing spot, the app combines weather, sea, pressure and solunar data into an hour-by-hour catch score and delivers a personalised AI forecast with Claude. It launched on 28 March 2026, runs on iOS and Android, and reached close to 10,000 users by November 2026.
+For a selected fishing spot, the app combines weather, sea, pressure and solunar data into an hour-by-hour catch score and delivers a personalised AI forecast with Claude. It launched on 28 March 2026, runs on iOS and Android, and passed 15,000 users by December 2026.
 
 ## Challenge
 
@@ -71,7 +71,7 @@ The app ships to iOS and Android from a single Expo / React Native codebase. The
 
 ## Results
 
-- Launched on 28 March 2026; close to 10,000 users by November 2026
+- Launched on 28 March 2026; over 15,000 users by December 2026
 - Top 20 in the Turkish App Store Sports category
 - Live on iOS and Android, earning revenue through subscriptions
 - About 67% lower AI cost per forecast
