@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Özel Yazılım Geliştirme: İhtiyaçlarınıza Özel Çözümler 2025"
+title: "Özel Yazılım Geliştirme Rehberi"
 date: 2025-01-03
-author: "Dijital Ajans Ekibi"
+author: "OrionSoft.dev Ekibi"
 categories: [Yazılım, Teknoloji]
 tags: [özel yazılım, custom software, web app, mobile app, crm, erp]
 excerpt: "Hazır yazılımlar iş süreçlerinize uymuyor mu? Özel yazılım geliştirmenin tüm yönlerini, maliyetlerini ve faydalarını keşfedin."

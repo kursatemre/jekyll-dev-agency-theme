@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "2025 Kurumsal Web Sitesi Tasarımı: Kapsamlı Rehber"
+title: "Kurumsal Web Sitesi Tasarımı Rehberi"
 date: 2025-01-15
-author: "Dijital Ajans Ekibi"
+author: "OrionSoft.dev Ekibi"
 categories: [Web Tasarım, Kurumsal]
 tags: [kurumsal web sitesi, web tasarım, dijital dönüşüm, SEO]
 excerpt: "Kurumsal web siteniz işletmenizin dijital vitrinidir. Modern, profesyonel ve kullanıcı dostu bir kurumsal web sitesinin tüm detaylarını keşfedin."

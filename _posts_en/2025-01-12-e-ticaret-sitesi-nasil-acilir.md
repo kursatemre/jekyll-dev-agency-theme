@@ -1,17 +1,19 @@
 ---
 layout: post
-title: "How to Start an E-Commerce Site in 2025? Step-by-Step Guide"
+title: "How to Start an E-Commerce Site: Step by Step"
 date: 2025-01-12
-author: "Digital Agency Team"
+author: "OrionSoft.dev Team"
 categories: [E-Commerce, Web Design]
 tags: [e-commerce, online sales, woocommerce, shopify, digital commerce]
 excerpt: "Everything you need to build your e-commerce site from scratch: platform selection, payment systems, logistics integration and more."
 featured_image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&h=630&fit=crop"
 lang: en
+description: "Step-by-step guide to starting an e-commerce site: choosing a platform, payment and shipping integrations, legal requirements, costs and marketing."
+last_modified_at: "2026-12-08"
 ---
 
 
-The e-commerce sector in Turkey is growing 40% annually and is expected to reach 1 trillion TL in 2025. Now is the perfect time to start online sales! In this comprehensive guide, you'll learn all the details of building a successful e-commerce site.
+According to the Turkish Ministry of Trade's E-Commerce Outlook Report published in May 2026, e-commerce volume in Turkey grew 52.2% in 2025 to 4.567 trillion TL. The market keeps growing every year. This guide walks through starting an e-commerce site step by step, from choosing a platform and integrating payments and shipping to legal requirements and marketing.
 
 ## Advantages of Starting an E-Commerce Site
 

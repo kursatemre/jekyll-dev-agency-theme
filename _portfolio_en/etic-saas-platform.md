@@ -21,6 +21,7 @@ technologies:
   - Prisma
   - Turborepo
 lang: en
+description: "Multi-tenant e-commerce SaaS platform: unlimited stores and products, multiple payment providers and a customizable theme system."
 ---
 
 

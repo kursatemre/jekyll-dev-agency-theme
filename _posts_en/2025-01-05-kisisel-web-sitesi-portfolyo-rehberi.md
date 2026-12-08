@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Personal Website and Portfolio Creation Guide 2025"
+title: "Personal Website and Portfolio Guide"
 date: 2025-01-05
-author: "Digital Agency Team"
+author: "OrionSoft.dev Team"
 categories: [Web Design, Portfolio]
 tags: [portfolio, personal site, freelancer, personal branding, cv website]
 excerpt: "How do you build your personal brand online as a freelancer, artist, or professional? Here are the secrets to creating an impressive portfolio website."

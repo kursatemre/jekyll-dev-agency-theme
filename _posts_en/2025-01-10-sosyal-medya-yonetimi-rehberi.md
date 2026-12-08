@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Social Media Management 2025: Professional Success Guide"
+title: "Social Media Management Guide"
 date: 2025-01-10
-author: "Digital Agency Team"
+author: "OrionSoft.dev Team"
 categories: [Social Media, Digital Marketing]
 tags: [social media, instagram, facebook, content marketing, brand management]
 excerpt: "The strategies, tools, and professional tips you need for your brand's success on social media in this comprehensive guide."

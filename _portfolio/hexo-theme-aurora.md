@@ -21,6 +21,7 @@ technologies:
   - Hexo
   - SCSS
   - Vite
+description: "Hexo için Vue 3 ve TypeScript ile geliştirilmiş blog teması: SPA navigasyonu, koyu/açık tema ve çoklu dil desteği."
 ---
 
 

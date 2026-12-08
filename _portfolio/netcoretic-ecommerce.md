@@ -21,6 +21,7 @@ technologies:
   - PostgreSQL
   - Elasticsearch
   - Docker
+description: "Clean Architecture ile geliştirilmiş e-ticaret platformu: sınırsız ürün varyasyonu, Elasticsearch entegrasyonu ve ödeme altyapısı desteği."
 ---
 
 

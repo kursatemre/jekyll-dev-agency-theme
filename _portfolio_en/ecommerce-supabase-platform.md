@@ -9,6 +9,7 @@ featured_image: "https://images.unsplash.com/photo-1557821552-17105176677c?w=120
 project_url: "https://e-commerce-supabase-bice.vercel.app/"
 excerpt: "Enterprise-grade e-commerce platform developed with Next.js 15 and Supabase. Trendyol integration, Meta Conversions API, Google Analytics, and advanced product variant system."
 lang: en
+description: "E-commerce platform built with Next.js and Supabase: Trendyol integration, Meta Conversions API, Google Analytics and product variants."
 ---
 
 

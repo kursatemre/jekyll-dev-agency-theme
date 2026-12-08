@@ -1,6 +1,6 @@
 ---
 layout: case-study
-title: "Arimia - Beekeeping and Honey Products E-Commerce"
+title: "Arimia - Honey Products E-Commerce"
 client: "Arimia"
 category: "E-Commerce"
 tags: [İkas, E-Commerce, Custom Design, CSS, JavaScript]
@@ -20,6 +20,7 @@ technologies:
   - HTML/CSS
   - JavaScript
   - Custom Scripts
+description: "Honey and beekeeping products store built on ikas with custom design and development: custom header, contact page and CSS/JS integrations."
 ---
 
 

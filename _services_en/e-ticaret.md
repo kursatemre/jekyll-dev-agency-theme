@@ -4,7 +4,7 @@ slug: e-ticaret
 lang: en
 category: web
 category_label: "Web & Software Solutions"
-description: "Maximize your online sales with custom-developed e-commerce software or ready-made solutions. Secure, fast, and user-friendly e-commerce sites with modern technologies."
+description: "Start selling online with ikas store setup, theme development or custom e-commerce software. Fast, secure and mobile-friendly e-commerce sites."
 icon: shopping-cart
 features:
   - Custom software development (Next.js, React, Supabase)

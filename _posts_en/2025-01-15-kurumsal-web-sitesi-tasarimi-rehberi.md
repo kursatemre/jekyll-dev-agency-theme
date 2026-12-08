@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "2025 Corporate Website Design: Comprehensive Guide"
+title: "Corporate Website Design Guide"
 date: 2025-01-15
-author: "Digital Agency Team"
+author: "OrionSoft.dev Team"
 categories: [Web Design, Corporate]
 tags: [corporate website, web design, digital transformation, SEO]
 excerpt: "Your corporate website is your business's digital storefront. Discover all the details of a modern, professional, and user-friendly corporate website."

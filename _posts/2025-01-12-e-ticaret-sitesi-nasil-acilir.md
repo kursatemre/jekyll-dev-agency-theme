@@ -1,16 +1,18 @@
 ---
 layout: post
-title: "2025'te E-Ticaret Sitesi Nasıl Açılır? Adım Adım Rehber"
+title: "E-Ticaret Sitesi Kurmak: Adım Adım Rehber"
 date: 2025-01-12
-author: "Dijital Ajans Ekibi"
+author: "OrionSoft.dev Ekibi"
 categories: [E-Ticaret, Web Tasarım]
 tags: [e-ticaret, online satış, woocommerce, shopify, dijital ticaret]
 excerpt: "E-ticaret sitenizi sıfırdan kurmak için ihtiyacınız olan her şey: platform seçimi, ödeme sistemleri, lojistik entegrasyonu ve daha fazlası."
 featured_image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&h=630&fit=crop"
+description: "E-ticaret sitesi kurmak için adım adım rehber: platform seçimi, ödeme ve kargo entegrasyonu, yasal yükümlülükler, maliyet ve pazarlama."
+last_modified_at: "2026-12-08"
 ---
 
 
-E-ticaret sektörü Türkiye'de yıllık %40 büyüyor ve 2025 yılında 1 trilyon TL'ye ulaşması bekleniyor. Online satışa başlamak için şimdi tam zamanı! Bu kapsamlı rehberde, başarılı bir e-ticaret sitesi kurmanın tüm detaylarını öğreneceksiniz.
+Ticaret Bakanlığı'nın Mayıs 2026'da yayımladığı Türkiye'de E-Ticaretin Görünümü Raporu'na göre Türkiye'de e-ticaret hacmi 2025'te bir önceki yıla göre %52,2 artarak 4 trilyon 567 milyar TL'ye ulaştı. E-ticaret sitesi kurmak isteyen bir işletme için pazar her yıl büyüyor. Bu rehberde e-ticaret sitesi kurmanın adımlarını; platform seçiminden ödeme ve kargo entegrasyonuna, yasal yükümlülüklerden pazarlamaya kadar anlatıyoruz.
 
 ## E-Ticaret Sitesi Açmanın Avantajları
 
@@ -22,11 +24,18 @@ E-ticaret sektörü Türkiye'de yıllık %40 büyüyor ve 2025 yılında 1 trily
 4. **Ölçülebilir Veriler**: Her şeyi analiz edin
 5. **Hızlı Büyüme**: Sınırsız ölçeklenebilirlik
 
-### İstatistikler
-- Türkiye'de 60+ milyon internet kullanıcısı
-- E-ticaret yapan kişi sayısı 45 milyonu geçti
-- Ortalama sepet tutarı ₺350-400 arası
-- Mobil alışveriş oranı %65
+### Türkiye'de E-Ticaret: 2025 Verileri
+
+Ticaret Bakanlığı, Türkiye'de E-Ticaretin Görünümü Raporu 2025 (Mayıs 2026):
+
+- E-ticaret hacmi: 4 trilyon 567 milyar TL (bir önceki yıla göre %52,2 artış)
+- Perakende e-ticaret hacmi: 2 trilyon 457 milyar TL (%51,8 artış)
+- İşlem sayısı: yaklaşık 5,94 milyar
+- E-ticaretin toplam ticaretteki payı: %19,5
+
+### Türkiye'de pratik bir başlangıç: ikas
+
+Türkiye'de satış yapacak çoğu işletme için en hızlı yol, ödeme, kargo ve e-fatura entegrasyonları hazır gelen yerli bir altyapı kullanmaktır. [ikas](/hizmetler/e-ticaret/) üzerinde özel tasarımlı bir mağaza ile birkaç hafta içinde satışa başlayabilirsiniz. İzmir ve Ege'deki işletmeler için [İzmir web tasarım](/izmir-web-tasarim/) sayfamıza da göz atabilirsiniz.
 
 ## E-Ticaret Platformu Seçimi
 

@@ -8,6 +8,7 @@ date: 2024-12-16
 featured_image: "https://images.unsplash.com/photo-1557821552-17105176677c?w=1200&h=630&fit=crop"
 project_url: "https://e-commerce-supabase-bice.vercel.app/"
 excerpt: "Next.js 15 ve Supabase ile geliştirilmiş enterprise-grade e-ticaret platformu. Trendyol entegrasyonu, Meta Conversions API, Google Analytics ve gelişmiş ürün varyant sistemi."
+description: "Next.js ve Supabase ile geliştirilmiş e-ticaret platformu: Trendyol entegrasyonu, Meta Conversions API, Google Analytics ve ürün varyant sistemi."
 ---
 
 

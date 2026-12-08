@@ -21,6 +21,7 @@ technologies:
   - Vite
   - Tailwind CSS
   - Framer Motion
+description: "Dijital ajans için web sitesi ve yönetim paneli: 7 hizmet kategorisi, portfolyo yönetimi, blog ve müşteri referansları."
 ---
 
 

@@ -8,6 +8,7 @@ date: 2024-12-17
 featured_image: "https://i.hizliresim.com/qb7nnmx.png"
 project_url: "https://ekipproje.com/"
 excerpt: "Türk mimarlık ve mühendislik firması için geliştirilmiş enterprise-grade web platformu. Next.js 15, Supabase ve gelişmiş admin panel ile lüks marka kimliği yansıtan modern çözüm."
+description: "Mimarlık ve mühendislik firması Ekip Proje için Next.js ve Supabase ile geliştirilmiş, yönetim panelli kurumsal web platformu."
 ---
 
 

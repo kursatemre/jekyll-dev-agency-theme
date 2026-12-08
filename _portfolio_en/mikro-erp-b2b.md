@@ -1,6 +1,6 @@
 ---
 layout: case-study
-title: "Mikro ERP B2B - Sales Representative Account Integrated System"
+title: "Mikro ERP B2B Sales System"
 client: "B2B Enterprise"
 category: "SaaS Platform"
 tags: [ERP, B2B, Mikro ERP, Sales Rep, Current Account]
@@ -20,6 +20,7 @@ technologies:
   - ASP.NET Core
   - SQL Server
 lang: en
+description: "B2B sales system integrated with Mikro ERP: accounts for field sales reps, branch stock tracking, 3D Secure payments and orders."
 ---
 
 

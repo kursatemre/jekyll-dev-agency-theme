@@ -21,6 +21,7 @@ technologies:
   - Firebase
   - CSS
 lang: en
+description: "Disney+ interface clone built with React and Firebase, with modern UI components and smooth animations."
 ---
 
 

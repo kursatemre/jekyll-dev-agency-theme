@@ -3,7 +3,7 @@ title: "E-Ticaret Çözümleri"
 slug: e-ticaret
 category: web
 category_label: "Web & Yazılım Çözümleri"
-description: "Size özel geliştirilmiş e-ticaret yazılımları veya hazır çözümlerle online satışlarınızı maksimize edin. Modern teknolojilerle güvenli, hızlı ve kullanıcı dostu e-ticaret siteleri."
+description: "ikas mağaza kurulumu, tema geliştirme ve ihtiyaca özel e-ticaret yazılımı ile online satışa başlayın. Hızlı, güvenli ve mobil uyumlu e-ticaret siteleri."
 icon: shopping-cart
 features:
   - Özel yazılım geliştirme (Next.js, React, Supabase)

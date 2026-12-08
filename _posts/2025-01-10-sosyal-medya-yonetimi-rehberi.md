@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Sosyal Medya Yönetimi 2025: Profesyonel Başarı Rehberi"
+title: "Sosyal Medya Yönetimi Rehberi"
 date: 2025-01-10
-author: "Dijital Ajans Ekibi"
+author: "OrionSoft.dev Ekibi"
 categories: [Sosyal Medya, Dijital Pazarlama]
 tags: [sosyal medya, instagram, facebook, content marketing, marka yönetimi]
 excerpt: "Markanızın sosyal medyada başarılı olması için ihtiyacınız olan stratejiler, araçlar ve profesyonel ipuçları bu kapsamlı rehberde."

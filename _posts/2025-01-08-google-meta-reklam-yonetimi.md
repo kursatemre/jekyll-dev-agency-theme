@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Google & Meta Reklam Yönetimi: 2025 Başarı Formülü"
+title: "Google ve Meta Reklam Yönetimi Rehberi"
 date: 2025-01-08
-author: "Dijital Ajans Ekibi"
+author: "OrionSoft.dev Ekibi"
 categories: [Dijital Reklam, PPC]
 tags: [google ads, facebook ads, instagram ads, ppc, dijital reklam, roas]
 excerpt: "Google ve Meta reklamlarıyla maksimum geri dönüş elde etmenin yolları. ROAS'ınızı 5X'e çıkaracak stratejiler ve taktikler."
