@@ -49,7 +49,7 @@ faq:
   - q: "İncir ve zeytinyağı ihracatı için hangi dillerde site gerekir?"
     a: "Hedef pazarınıza bağlı. Çoğu üretici için Türkçe ve İngilizce iyi bir başlangıçtır; Almanca gibi ek diller satış yaptığınız ülkeye göre eklenebilir. Her dil için Google'ın doğru ülkeye doğru sayfayı göstermesini sağlayan ayarları yapıyoruz."
   - q: "Aydın'a gelip görüşebilir misiniz?"
-    a: "Süreci online ve WhatsApp üzerinden yürütüyoruz; site geliştirilirken her aşamayı önizleme linkinden kendi telefonunuzda görebilirsiniz. Aydın İzmir'e yakın olduğundan büyük projelerde yüz yüze görüşme de planlanabilir."
+    a: "Süreci online ve WhatsApp üzerinden yürütüyoruz; site geliştirilirken her aşamayı önizleme linkinden kendi telefonunuzda görebilirsiniz. Fiziksel bir ofisimiz yok; Aydın İzmir'e yakın olduğundan büyük projelerde işletmenize gelerek görüşme de planlanabilir."
 ---
 
 ## Aydın'daki işletmeler için web ve yazılım

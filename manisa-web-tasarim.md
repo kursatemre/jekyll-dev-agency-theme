@@ -45,7 +45,7 @@ faq:
   - q: "Kuru üzüm veya zeytinyağı gibi ürünlerimizi internetten satmak istiyoruz. Nereden başlamalıyız?"
     a: "Çoğu üretici için en hızlı başlangıç, ikas gibi ödeme, kargo ve fatura entegrasyonları hazır gelen bir altyapı üzerinde özel tasarımlı bir mağazadır. Ürün fotoğrafları, üretim hikâyesi ve güven veren sayfalar satışın anahtarıdır. Satışlar büyüdükçe pazaryeri entegrasyonları eklenebilir."
   - q: "Manisa'dayız, yüz yüze görüşebilir miyiz?"
-    a: "Görüşmelerin çoğunu online ve WhatsApp üzerinden yürütüyoruz. Manisa İzmir'e komşu olduğu için gerektiğinde yüz yüze görüşme de planlayabiliriz."
+    a: "Görüşmelerin çoğunu online ve WhatsApp üzerinden yürütüyoruz. Fiziksel bir ofisimiz yok; Manisa İzmir'e komşu olduğu için gerektiğinde işletmenize gelerek görüşebiliriz."
   - q: "Mevcut sitemizi yenilemek mi, sıfırdan yapmak mı daha iyi?"
     a: "Mevcut sitenizi önce ücretsiz inceliyoruz: hız, mobil uyum, Google'daki görünürlük ve içerik. Altyapı sağlamsa yenileme, değilse sıfırdan yapım öneriyoruz ve nedenini açıkça yazıyoruz."
 ---
@@ -54,7 +54,7 @@ faq:
 
 Manisa; büyük bir organize sanayi bölgesi, Türkiye'nin kuru üzüm ve zeytin ambarı olan ilçeleri ve tarihî, doğal turizm alanlarıyla çok farklı işletme türlerini bir arada barındıran bir şehir. Bu yüzden "Manisa web tasarım" ihtiyacı da tek tip değil. Bir OSB tedarikçisinin sitesi yabancı alıcıya güven vermeli; bir üzüm üreticisinin sitesi satış yapmalı; Şehzadeler ve Yunusemre'deki bir esnafın sitesi ise telefonda tek dokunuşla aranabilmeli.
 
-OrionSoft.dev, Manisa'ya komşu İzmir'den çalışan bir web tasarım ve yazılım stüdyosu. Manisa'daki işletmelerle online ve hızlı iletişimle çalışıyor, gerektiğinde yüz yüze görüşüyoruz.
+OrionSoft.dev, Manisa'ya komşu İzmir'den çalışan bir web tasarım ve yazılım stüdyosu. Manisa'daki işletmelerle online ve hızlı iletişimle çalışıyor, gerektiğinde işletmenize gelerek görüşüyoruz.
 
 ## Sanayi ve tedarikçi firmalar
 

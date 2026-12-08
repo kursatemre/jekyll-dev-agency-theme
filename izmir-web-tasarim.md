@@ -45,7 +45,7 @@ faq:
   - q: "Web sitesi yaptırma fiyatları neye göre değişir?"
     a: "Fiyatı belirleyen başlıca etkenler sayfa sayısı, özel tasarım ihtiyacı, dil sayısı, e-ticaret veya entegrasyon gereksinimi ve içeriğin kim tarafından hazırlanacağıdır. Kısa bir görüşmeden sonra ücretsiz ve yazılı teklif hazırlıyoruz."
   - q: "Yüz yüze görüşebilir miyiz?"
-    a: "Görüşmelerin çoğunu online ve WhatsApp üzerinden yapıyoruz. İzmir'deki işletmelerle gerektiğinde yüz yüze de görüşebiliriz."
+    a: "Evet. Fiziksel bir ofisimiz yok; bunun yerine İzmir'deki işletmelere gelerek, işinizin başında görüşüyoruz. Ara görüşmeleri online ve WhatsApp üzerinden yürütüyoruz."
   - q: "Sitem Google'da çıkar mı?"
     a: "Her sitede teknik SEO altyapısını kuruyoruz: sayfa başlıkları, açıklamalar, yapılandırılmış veri, site haritası ve Google Search Console kurulumu. Sıralama zaman alır ve kimse ilk sırayı garanti edemez; ancak doğru kurulan bir site Google'a hızla girer. Örneğin kendi ürünümüz balikcepte.app'in sayfaları yayından sonraki iki hafta içinde Google dizinine girdi."
   - q: "Siteyi kendim güncelleyebilir miyim?"
