@@ -25,7 +25,7 @@
 
 ## Öne çıkan projeler
 
-- [Balık Cepte](https://orionsoft.dev/portfolyo/balik-cepte-mobile-app/): OrionSoft'un kendi geliştirdiği, yapay zekâ destekli balıkçılık uygulaması. iOS ve Android'de yayında; 28 Mart 2026'da çıktı, 10.000'e yakın kullanıcıya ulaştı ve App Store Türkiye Spor kategorisinde ilk 20'ye girdi. Web: https://balikcepte.app
+- [Balık Cepte](https://orionsoft.dev/portfolyo/balik-cepte-mobile-app/): OrionSoft'un kendi geliştirdiği, yapay zekâ destekli balıkçılık uygulaması. iOS ve Android'de yayında; 28 Mart 2026'da çıktı, Aralık 2026 itibarıyla 15.000'i aşkın kullanıcıya ulaştı ve App Store Türkiye Spor kategorisinde ilk 20'ye girdi. Web: https://balikcepte.app
 - [MenumGo](https://orionsoft.dev/portfolyo/menumgo-digital-menu/): Restoranlar için QR kod tabanlı dijital menü sistemi.
 - [Arimia](https://orionsoft.dev/portfolyo/arimia-ecommerce/): ikas altyapısında bal ve arıcılık ürünleri e-ticaret sitesi.
 - [BCS İçecek](https://orionsoft.dev/portfolyo/bcs-icecek-corporate-website/): Next.js ile geliştirilmiş kurumsal web sitesi.

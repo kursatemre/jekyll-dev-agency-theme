@@ -52,7 +52,7 @@ faq:
   - q: "Restoranımız için menü ve Google Haritalar yeterli mi, ayrıca site gerekir mi?"
     a: "Küçük bir işletme için güncel bir Google İşletme Profili ve QR menü çoğu zaman iyi bir başlangıçtır. Etkinlik, rezervasyon, grup menüsü ya da yabancı misafir için ayrıntılı bilgi vermek istiyorsanız tek sayfalık hızlı bir site büyük fark yaratır."
   - q: "Teknoparkta bir girişimiz, ilk sürümü birlikte çıkarabilir miyiz?"
-    a: "Evet. Kendi ürünümüz Balık Cepte'yi fikirden App Store ve Google Play'e ve 10.000'e yakın kullanıcıya taşıdık. İlk görüşmede ürününüzün ilk sürümünde neyin olması gerektiğini birlikte çıkarıyoruz."
+    a: "Evet. Kendi ürünümüz Balık Cepte'yi fikirden App Store ve Google Play'e ve 15.000'i aşkın kullanıcıya taşıdık. İlk görüşmede ürününüzün ilk sürümünde neyin olması gerektiğini birlikte çıkarıyoruz."
 ---
 
 ## Yarımadanın kendi web tasarımcısı
